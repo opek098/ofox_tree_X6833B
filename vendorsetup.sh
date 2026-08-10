@@ -99,7 +99,7 @@ MEM=$(free -h | awk '/^Mem:/ {print $2}')
 
 echo -e "\n${GRAY}─────────────────────────────────────────────────────────────────────────────────────────${NC}"
 printf "${RED}» OPERATOR:${NC} %-19s ${CYAN}» NODE:${NC} %-19s ${WHITE}» STATUS:${NC} ONLINE\n" "XTENSEI" "ShadowbytePjkt"
-printf "${RED}» TARGET:${NC}   %-19s ${CYAN}» BRANCH:${NC} %-19s ${WHITE}» ARCH:${NC}   ARM64\n" "INFINIX NOTE 30" "PBRP-12.1"
+printf "${RED}» TARGET:${NC}   %-19s ${CYAN}» BRANCH:${NC} %-19s ${WHITE}» ARCH:${NC}   ARM64\n" "INFINIX NOTE 30" "TWRP-12.1"
 printf "${RED}» CPU CORES:${NC} %-18s ${CYAN}» RAM:${NC} %-20s\n" "$CORES" "$MEM"
 echo -e "${GRAY}─────────────────────────────────────────────────────────────────────────────────────────${NC}\n"
 
