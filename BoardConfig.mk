@@ -176,3 +176,6 @@ TARGET_RECOVERY_DEVICE_MODULES := libinit_Infinix-X6833B
 
 # TWRP Configs
 TW_DEVICE_VERSION := X6833B_Opek_Furina
+
+# Crypto & Keymaster Configuration
+OF_DEFAULT_KEYMASTER_VERSION := 4.1
